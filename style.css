@@ -1,0 +1,436 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(22,41,94,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00aeef;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),
+    rgba(0,0,0,.45)),
+    url(img/Gemini_Generated_Image_oqwkd7oqwkd7oqwk.png);
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:white;
+    max-width:850px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4.5rem;
+    margin-bottom:20px;
+    text-shadow:2px 2px 15px rgba(0,0,0,.5);
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    background:#00aeef;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* GERAL */
+
+section{
+    padding:100px 8%;
+}
+
+h2{
+    text-align:center;
+    color:#16295e;
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+p{
+    line-height:1.8;
+}
+
+/* ABOUT */
+
+.about{
+    padding: 120px 8%;
+}
+
+.about h2{
+    text-align: center;
+    margin-bottom: 50px;
+    color: #16295e;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-text{
+    flex: 1;
+}
+
+.about-text p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.about-image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:0.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#16295e;
+    margin-bottom:15px;
+}
+
+/* WHY */
+
+.why{
+    background:white;
+}
+
+/* STATS */
+
+.stats{
+    background:#16295e;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:60px;
+    text-align:center;
+}
+
+.stat-box h3{
+    color:#00aeef;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    color:white;
+}
+
+/* DESTINATIONS */
+
+.destinations{
+    background:#f4f7fc;
+}
+
+.destination{
+    border-top:5px solid #00aeef;
+}
+
+
+
+.countries{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.country{
+    height:300px;
+    border-radius:20px;
+    display:flex;
+    align-items:end;
+    padding:30px;
+    color:white;
+    font-size:1.8rem;
+    font-weight:700;
+    background-size:cover;
+    background-position:center;
+    transition:.4s;
+}
+
+.country:hover{
+    transform:scale(1.03);
+}
+
+.usa{
+    background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+    url(img/usa.jpg);
+}
+
+.canada{
+    background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+    url(img/canada.jpg);
+}
+
+.uk{
+    background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+    url(img/uk.jpg);
+}
+
+.australia{
+    background:
+    linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+    url(img/australia.jpg);
+}
+
+.usa,
+.canada,
+.uk,
+.australia{
+    background-size: cover;
+    background-position: calc();
+}
+
+/* PROGRAMS */
+
+.programs{
+    background:white;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+    background:#eef4ff;
+}
+
+.testimonials strong{
+    display:block;
+    margin-top:15px;
+    color:#16295e;
+}
+
+/* CONTACT */
+
+.contact{
+    background:white;
+}
+
+.contact form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,
+.contact select,
+.contact textarea{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:1rem;
+}
+
+.contact textarea{
+    resize:none;
+    height:140px;
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus{
+    outline:none;
+    border-color:#00aeef;
+}
+
+.contact button{
+    background:#00aeef;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.contact button:hover{
+    background:#0097d1;
+}
+
+/* FOOTER */
+
+footer{
+    background:#16295e;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin-top:5px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1.1rem;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    h2{
+        font-size:2rem;
+    }
+
+    .stats{
+        flex-direction:column;
+        gap:30px;
+    }
+
+}
+
+@media(max-width:768px){
+    .about-container{
+        flex-direction: column;
+    }
+}
